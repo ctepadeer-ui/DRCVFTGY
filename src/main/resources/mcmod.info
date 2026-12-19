@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "unclepetrovich",
+    "name": "Uncle Petrovich Boss Mod",
+    "description": "Adds boss Uncle Petrovich with 100,000 HP, 3 phases, and the Chekushka 67 (normal and peak form with time travel and 3 secret cards).",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["Player"],
+    "credits": "Created for Forge 1.12.2"
+  }
+]
